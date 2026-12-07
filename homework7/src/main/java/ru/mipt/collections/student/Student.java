@@ -1,6 +1,5 @@
 package ru.mipt.collections.student;
 
-/** An immutable student record. */
 public record Student(int id, String name, double grade) {
     public Student {
         if (id <= 0) {
